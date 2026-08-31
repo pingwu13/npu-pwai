@@ -1,0 +1,33 @@
+[project]
+name = "pwai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pingwu13", email = "2779316080@qq.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "absl-py>=2.3.1",
+    "attrs>=26.1.0",
+    "cffi>=1.12.3",
+    "cython>=3.3.0",
+    "decorator>=4.4.0",
+    "numpy==1.24.0",
+    "pathlib2>=2.3.7.post1",
+    "protobuf==3.20.*",
+    "psutil>=7.2.2",
+    "pyyaml>=6.0.3",
+    "requests>=2.32.5",
+    "scipy>=1.13.1",
+    "sympy>=1.5.1",
+    "torch==2.4.0",
+    "torch-npu==2.4.0.post2",
+]
+
+[project.scripts]
+pwai = "pwai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
